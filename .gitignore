@@ -1,0 +1,7 @@
+models/
+exports/
+.venv/
+.build/
+.swiftpm/
+__pycache__/
+*.pyc
